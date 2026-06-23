@@ -116,7 +116,7 @@ pip install -r requirements.txt
 
 (hiện tại có file rawdata.zip chứa data đã chạy,
 
-có thể giải nén để chạy chuyển sang stage 2 chạy luôn,
+có thể giải nén để chạy chuyển sang stage 2 chạy luôn [Link drive](https://drive.google.com/drive/folders/1xc1oZDKnZVXBSOexNsx-jYGxQdIVJVl5?usp=sharing),
 
 nếu muốn thực nghiệm các cấu hình khác chạy lại theo hướng dẫn)
 
