@@ -1,0 +1,42 @@
+# Stage 1 configuration — MHD + Tabu Search
+# All values here override the dataclass defaults in src/config.py
+
+BOX_SIZE: 99.6
+N_CIRCLES: 16127
+R_MIN: 0.35
+R_MAX: 0.60
+RANDOM_SEED: 42
+
+SPATIAL_CELL_SIZE: 1.2
+CONTACT_EPS: 1.0e-6
+GEOM_EPS: 1.0e-9
+MAX_FRONTIER_SIZE: 20
+CORNER_CANDIDATES: true
+
+MAX_ITER: 5000
+NEIGHBOR_COUNT: 50
+TABU_TENURE: 100
+
+# Stop when best porosity delta < CONVERGENCE_EPS over CONVERGENCE_WINDOW iters.
+# eps_min = pi * R_MIN^2 / BOX_SIZE^2 = 3.85e-5  (one smallest circle)
+CONVERGENCE_EPS: 3.85e-5
+CONVERGENCE_WINDOW: 50
+
+N_GROUP_BREAKPOINT: 15
+N_GROUP_LOW_DENSITY: 15
+N_GROUP_WINDOW_SHUFFLE: 10
+N_GROUP_RANDOM_SWAP: 10 
+WINDOW_SIZE: 500
+
+INITIAL_ORDER: "descending"
+ALLOW_SIDEWAYS: true
+
+DATASET_DIR: "data/rawdata"
+SAVE_ORDER_SEQUENCES: true
+
+CHECKPOINT_DIR: "outputs/checkpoints"
+CHECKPOINT_EVERY: 1
+
+LOG_DIR: "outputs/logs"
+
+MAX_RUNTIME_SEC: 36000.0 # 10 hours

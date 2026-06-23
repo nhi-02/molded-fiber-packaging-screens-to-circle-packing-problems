@@ -1,0 +1,16 @@
+common:
+  n_iterations: 30
+  n_neighbors_M: 50
+  seed: 6
+
+ranker_variants:
+  - {name: "K2",  K: 2}
+  - {name: "K4",  K: 4}
+  - {name: "K8",  K: 8}
+  - {name: "K16", K: 16}
+
+paths:
+  base_radii:    "data/rawdata/radii/base_radii.npy"
+  stage1_config: "configs/stage1.yaml"
+  ranker_model:  "rankerXGB/model/artifacts/xgb_ranker.json"
+  output_dir:    "outputs/stage2/logs"

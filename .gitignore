@@ -1,0 +1,35 @@
+# ========================================================
+# PYTHON CACHES & VIRTUAL ENVIRONMENTS
+# ========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+env/
+.env
+.venv
+
+# ========================================================
+# JUPYTER NOTEBOOK & IDEs
+# ========================================================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# ========================================================
+# PROJECT DATA & ARTIFACTS
+# ========================================================
+# Bỏ qua toàn bộ dữ liệu sinh ra trong quá trình chạy
+data/*
+
+# Bỏ qua các file trung gian và log của RankerXGB
+rankerXGB/data/*
+rankerXGB/model/artifacts/*
+rankerXGB/runs/*
+
+# Bỏ qua toàn bộ outputs sinh ra khi chạy Stage 2
+outputs/*

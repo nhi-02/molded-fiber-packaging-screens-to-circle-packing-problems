@@ -1,0 +1,19 @@
+# --- Core Science & Math ---
+numpy>=1.21.0
+numba>=0.56.0
+pandas>=1.3.0
+pyarrow>=10.0.0   # Dùng để đọc/ghi file .parquet tốc độ cao trong pandas
+
+# --- Machine Learning & Optimization ---
+xgboost>=2.0.0    # Hỗ trợ tốt nhất cho Ranker (ndcg@k)
+optuna>=3.0.0     # Dùng để tuning hyperparameter tự động
+
+# --- Data Visualization ---
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# --- Utilities ---
+tqdm>=4.64.0      # Hiển thị thanh tiến trình
+ipywidgets>=8.0.0 # Bắt buộc để tqdm hiển thị thanh chạy trong Notebook
+pyyaml>=6.0       # Đọc/ghi file cấu hình (.yaml)
+ipykernel>=6.0.0  # Hỗ trợ chạy Jupyter Notebook (.ipynb) trong VS Code
