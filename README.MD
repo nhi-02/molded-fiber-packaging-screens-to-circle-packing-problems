@@ -2,7 +2,7 @@
 
 Dự án nghiên cứu áp dụng **thuật toán xếp vòng tròn (circle packing)** để tối ưu hoá bố cục lỗ tròn trên khuôn lưới lọc (screens) trong sản xuất bao bì sợi hữu cơ (molded fiber packaging). Mục tiêu là tối đa hoá **porosity** — tỉ lệ diện tích các vòng tròn trên tổng diện tích hộp chứa — tương đương xếp được càng nhiều lỗ tròn càng tốt vào một khung hình vuông.
 
-Pipeline gồm 3 giai đoạn chính:
+Pipeline gồm 2 stage chính:
 
 ```
 Stage 1: Sinh dữ liệu       →  MHD + Tabu Search
