@@ -1,6 +1,8 @@
-# Molded Fiber Packaging — Screens to Circle Packing Problems
+# Molded Fiber Pakaging Screens to Circle packing problems with XGBoost
 
-Dự án nghiên cứu áp dụng **thuật toán xếp vòng tròn (circle packing)** để tối ưu hoá bố cục lỗ tròn trên khuôn lưới lọc (screens) trong sản xuất bao bì sợi hữu cơ (molded fiber packaging). Mục tiêu là tối đa hoá **porosity** — tỉ lệ diện tích các vòng tròn trên tổng diện tích hộp chứa — tương đương xếp được càng nhiều lỗ tròn càng tốt vào một khung hình vuông.
+Dự án nghiên cứu áp dụng **thuật toán xếp vòng tròn (circle packing)** để tối ưu hoá độ rỗng khuôn lưới lọc (screens) trong sản xuất bao bì sợi hữu cơ (molded fiber packaging). Mục tiêu là tối đa hoá **porosity** — tỉ lệ diện tích các vòng tròn trên tổng diện tích hộp chứa — tương đương xếp được càng nhiều lỗ tròn càng tốt vào một khung hình vuông.
+
+Phương pháp: Hybrid thuật toán Maximum Hole Degree và Tabu Search, kết hợp tăng tốc bằng ranker Extreme Gradient Boosting. 
 
 Pipeline gồm 2 stage chính:
 
